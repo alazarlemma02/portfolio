@@ -51,7 +51,11 @@ function ThinkFlowIcon() {
       className="thinkflow-logo-badge inline-flex h-12 w-12 items-center justify-center rounded-md"
       aria-hidden="true"
     >
-      <img src="/thinkflow-logo.png" alt="" className="h-9 w-9 object-contain" />
+      <img
+        src={`${import.meta.env.BASE_URL}thinkflow-logo.png`}
+        alt=""
+        className="h-9 w-9 object-contain"
+      />
     </span>
   );
 }
