@@ -4,11 +4,11 @@ Personal portfolio site for Alazar Keneni, built as a single-page React applicat
 The site presents education, experience, selected projects, skills, and direct contact
 links with responsive motion-driven UI details.
 
-[![Email](https://img.shields.io/badge/Email-alazar03lemma%40gmail.com-1A5276?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alazar03lemma@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alazarlemma02-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alazarlemma02/)
-[![Telegram](https://img.shields.io/badge/Telegram-%40alazar__lemma-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/alazar_lemma)
-[![GitHub](https://img.shields.io/badge/GitHub-alazarlemma02-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alazarlemma02)
-[![Upwork](https://img.shields.io/badge/Upwork-View_Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f82331c91d5a0099?mp_source=share)
+[![Email](https://img.shields.io/badge/Email-1A5276?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alazar03lemma@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alazarlemma02/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/alazar_lemma)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alazarlemma02)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f82331c91d5a0099?mp_source=share)
 
 ## Stack
 
