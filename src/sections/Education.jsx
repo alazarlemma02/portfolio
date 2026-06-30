@@ -8,7 +8,7 @@ function SchoolMark({ item }) {
     return (
       <div className="uopeople-mark mb-6 rounded-md px-4 py-3">
         <img
-          src="/uopeople-logo.png"
+          src={`${import.meta.env.BASE_URL}uopeople-logo.png`}
           alt="University of the People logo"
           className="uopeople-logo-img"
         />
@@ -18,7 +18,11 @@ function SchoolMark({ item }) {
 
   return (
     <div className="bits-mark mb-6 rounded-md px-4 py-3">
-      <img src="/bits-college.png" alt="BITS College logo" className="bits-logo-img" />
+      <img
+        src={`${import.meta.env.BASE_URL}bits-college.png`}
+        alt="BITS College logo"
+        className="bits-logo-img"
+      />
     </div>
   );
 }

@@ -218,7 +218,7 @@ function Experience() {
                       {item.role === 'GDG on Campus Chapter Lead' && (
                         <span className="gdg-logo-badge inline-flex h-12 w-16 shrink-0 items-center justify-center rounded-md shadow-sm">
                           <img
-                            src="/gdg-logo.png"
+                            src={`${import.meta.env.BASE_URL}gdg-logo.png`}
                             alt="GDG logo"
                             className="h-8 w-12 object-contain"
                           />
@@ -227,7 +227,7 @@ function Experience() {
                       {item.role === 'Mobile Developer Intern' && (
                         <span className="mss-logo-badge inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-md shadow-sm">
                           <img
-                            src="/mss-logo.png"
+                            src={`${import.meta.env.BASE_URL}mss-logo.png`}
                             alt="Micro Sun & Solutions logo"
                             className="h-14 w-14 object-contain"
                           />
@@ -236,7 +236,7 @@ function Experience() {
                       {item.organization === 'Mentor Knowledge Solutions' && (
                         <span className="mks-logo-badge inline-flex h-16 w-12 shrink-0 items-center justify-center rounded-md shadow-sm">
                           <img
-                            src="/mks-logo.png"
+                            src={`${import.meta.env.BASE_URL}mks-logo.png`}
                             alt="Mentor Knowledge Solutions logo"
                             className="h-14 w-8 object-contain"
                           />
